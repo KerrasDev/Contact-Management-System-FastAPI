@@ -1,0 +1,18 @@
+{
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.pylint",
+        "ms-python.flake8",
+        "ms-python.autopep8",
+        "ms-python.black-formatter",
+        "ms-python.isort",
+        "visualstudioexptteam.vscodeintellicode",
+        "kevinrose.vsc-python-indent",
+        "littlefoxteam.vscode-python-test-adapter",
+        "formulahendry.code-runner",
+        "yzhang.markdown-all-in-one",
+        "shardulm94.trailing-spaces",
+        "njpwerner.autodocstring"
+    ]
+}

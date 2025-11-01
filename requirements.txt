@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+rich
+thefuzz[speedup]
+pytest
+pytest-mock
